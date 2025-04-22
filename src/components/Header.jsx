@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router";
+import { Link, NavLink } from "react-router";
 import Button from "./Button";
 
 const Header = () => {
@@ -49,18 +49,18 @@ const Header = () => {
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal space-x-10">
-            <Link to={"/"}>
+            <NavLink className={({isActive})=>isActive?'border-b border-red-400':''} to={"/"}>
               <li className="font-medium text-base text-[#525252]">Home</li>
-            </Link>
-            <Link to={"/my-booking"}>
+            </NavLink>
+            <NavLink to={"/my-booking"}>
               <li className="font-medium text-base text-[#525252]">My-Booking</li>
-            </Link>
-            <Link to={"/blog"}>
+            </NavLink>
+            <NavLink to={"/blog"}>
               <li className="font-medium text-base text-[#525252]">Blogs</li>
-            </Link>
-            <Link to={"/contact-us"}>
+            </NavLink>
+            <NavLink to={"/contact-us"}>
               <li className="font-medium text-base text-[#525252]">Contact Us</li>
-            </Link>
+            </NavLink>
           </ul>
         </div>
         <div className="navbar-end">

@@ -7,8 +7,10 @@ const MainLayouts = () => {
   return (
     <div>
       <Header></Header>
-      <div className="max-w-[1280px] mx-auto px-5">
-        <Outlet></Outlet>
+      <div className="px-5 bg-[#EFEFEF]">
+        <div className="max-w-[1280px] mx-auto">
+           <Outlet></Outlet> 
+        </div>
       </div>
       <Footer className='px-5'></Footer>
     </div>
