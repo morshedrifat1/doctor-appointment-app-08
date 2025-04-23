@@ -1,0 +1,147 @@
+[
+    {
+      "id": 1,
+      "img": "https://i.ibb.co.com/nMLzhrxZ/doctor1.jpg",
+      "name": "Dr. Mohammad Rafiq Hasan",
+      "education": "MBBS, FCPS (Medicine)",
+      "speciality": "Internal Medicine",
+      "experience": 12,
+      "working": "Square Hospital, Dhaka",
+      "reg": "BMC-204512",
+      "available": ["Saturday", "Monday", "Wednesday"],
+      "fee": 1000
+    },
+    {
+      "id": 2,
+      "img": "https://i.ibb.co.com/nMMftWF8/doctor2.jpg",
+      "name": "Dr. Asif Mahmud Khan",
+      "education": "MBBS, MS (Orthopedics)",
+      "speciality": "Orthopedic Surgeon",
+      "experience": 8,
+      "working": "United Hospital, Dhaka",
+      "reg": "BMC-198745",
+      "available": ["Sunday", "Tuesday", "Thursday"],
+      "fee": 1200
+    },
+    {
+      "id": 3,
+      "img": "https://i.ibb.co.com/9Hz8xjGG/doctor3.jpg",
+      "name": "Dr. Shahinur Rahman",
+      "education": "MBBS, MD (Cardiology)",
+      "speciality": "Cardiologist",
+      "experience": 15,
+      "working": "LabAid Cardiac Hospital, Dhaka",
+      "reg": "BMC-187654",
+      "available": ["Saturday", "Tuesday", "Thursday"],
+      "fee": 1500
+    },
+    {
+      "id": 4,
+      "img": "https://i.ibb.co.com/HDqKx3Mw/doctor4.jpg",
+      "name": "Dr. Tanvir Ahmed",
+      "education": "MBBS, FCPS (Surgery)",
+      "speciality": "General Surgeon",
+      "experience": 10,
+      "working": "Popular Diagnostic Center, Dhanmondi",
+      "reg": "BMC-201134",
+      "available": ["Sunday", "Monday", "Wednesday"],
+      "fee": 1100
+    },
+    {
+      "id": 5,
+      "img": "https://i.ibb.co.com/ccK3t4yf/doctor5.jpg",
+      "name": "Dr. Farhan Hossain",
+      "education": "MBBS, DDV (Dermatology)",
+      "speciality": "Dermatologist",
+      "experience": 6,
+      "working": "Ibn Sina Hospital, Dhaka",
+      "reg": "BMC-205678",
+      "available": ["Monday", "Wednesday", "Friday"],
+      "fee": 900
+    },
+    {
+      "id": 6,
+      "img": "https://i.ibb.co.com/s9wZqLLc/doctor6.jpg",
+      "name": "Dr. Arafat Karim",
+      "education": "MBBS, MS (ENT)",
+      "speciality": "ENT Specialist",
+      "experience": 9,
+      "working": "Green Life Hospital, Dhaka",
+      "reg": "BMC-202398",
+      "available": ["Sunday", "Tuesday", "Thursday"],
+      "fee": 1000
+    },
+    {
+      "id": 7,
+      "img": "https://i.ibb.co.com/93zhNFvv/doctor7.jpg",
+      "name": "Dr. Nasir Uddin",
+      "education": "MBBS, MD (Neurology)",
+      "speciality": "Neurologist",
+      "experience": 13,
+      "working": "Bangabandhu Sheikh Mujib Medical University (BSMMU)",
+      "reg": "BMC-193876",
+      "available": ["Saturday", "Monday", "Wednesday"],
+      "fee": 1300
+    },
+    {
+      "id": 8,
+      "img": "https://i.ibb.co.com/nqDXhL4d/doctor8.jpg",
+      "name": "Dr. Imtiaz Hossain",
+      "education": "MBBS, FCPS (Pediatrics)",
+      "speciality": "Pediatrician",
+      "experience": 11,
+      "working": "Dhaka Shishu Hospital",
+      "reg": "BMC-200245",
+      "available": ["Sunday", "Tuesday", "Friday"],
+      "fee": 950
+    },
+    {
+      "id": 9,
+      "img": "https://i.ibb.co.com/fdpDs4NV/doctor9.jpg",
+      "name": "Dr. Kamrul Ahsan",
+      "education": "MBBS, MD (Nephrology)",
+      "speciality": "Nephrologist",
+      "experience": 14,
+      "working": "National Institute of Kidney Diseases & Urology",
+      "reg": "BMC-195643",
+      "available": ["Saturday", "Monday", "Thursday"],
+      "fee": 1200
+    },
+    {
+      "id": 10,
+      "img": "https://i.ibb.co.com/d4XL4b7L/doctor10.jpg",
+      "name": "Dr. Sabbir Rahman",
+      "education": "MBBS, MD (Gastroenterology)",
+      "speciality": "Gastroenterologist",
+      "experience": 10,
+      "working": "Ibn Sina Gastro Liver Centre",
+      "reg": "BMC-203214",
+      "available": ["Sunday", "Wednesday", "Friday"],
+      "fee": 1150
+    },
+    {
+      "id": 11,
+      "img": "https://i.ibb.co.com/4wZR3M5g/doctor11.jpg",
+      "name": "Dr. Rashedul Islam",
+      "education": "MBBS, MS (Urology)",
+      "speciality": "Urologist",
+      "experience": 7,
+      "working": "National Institute of Cancer Research & Hospital",
+      "reg": "BMC-204378",
+      "available": ["Saturday", "Tuesday", "Thursday"],
+      "fee": 1050
+    },
+    {
+      "id": 12,
+      "img": "https://i.ibb.co.com/8g12ctpQ/doctor12.jpg",
+      "name": "Dr. Mahbub Alam",
+      "education": "MBBS, FCPS (Psychiatry)",
+      "speciality": "Psychiatrist",
+      "experience": 9,
+      "working": "Mental Health Centre, Dhaka",
+      "reg": "BMC-206548",
+      "available": ["Monday", "Wednesday", "Friday"],
+      "fee": 950
+    }
+  ]
+  

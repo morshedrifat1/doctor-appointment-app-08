@@ -44,21 +44,21 @@ const Header = () => {
             </ul>
           </div>
           <Link to={"/"}>
-            <img src="img/logo.png" alt="" />
+            <img src="/img/logo.png" alt="" />
           </Link>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal space-x-10">
-            <NavLink className={({isActive})=>isActive?'border-b border-red-400':''} to={"/"}>
+            <NavLink className={({isActive})=>isActive?'border-b-2 border-[#0f0f0f] pb-1':''} to={"/"}>
               <li className="font-medium text-base text-[#525252]">Home</li>
             </NavLink>
-            <NavLink to={"/my-booking"}>
+            <NavLink className={({isActive})=>isActive?'border-b-2 border-[#0f0f0f] pb-1':''} to={"/my-booking"}>
               <li className="font-medium text-base text-[#525252]">My-Booking</li>
             </NavLink>
-            <NavLink to={"/blog"}>
+            <NavLink className={({isActive})=>isActive?'border-b-2 border-[#0f0f0f] pb-1':''} to={"/blog"}>
               <li className="font-medium text-base text-[#525252]">Blogs</li>
             </NavLink>
-            <NavLink to={"/contact-us"}>
+            <NavLink className={({isActive})=>isActive?'border-b-2 border-[#0f0f0f] pb-1':''} to={"/contact-us"}>
               <li className="font-medium text-base text-[#525252]">Contact Us</li>
             </NavLink>
           </ul>
